@@ -1,0 +1,50 @@
+.root {
+    /* ===== Core theme colors (used app-wide) ===== */
+
+    /* Persimmon — solid accent: drives BOTH the search and Favorites button fill */
+    -color-accent-emphasis: #F35900;
+
+    /* Persimmon — accent text color: the "Music Explorer" header */
+    -color-accent-fg: #F35900;
+
+    /* Chartreuse, ~30% opacity — hover state on both accent buttons */
+    -color-accent-muted: #D8CF004d;
+
+    /* Chartreuse, ~10% opacity — lighter hover/selection tint */
+    -color-accent-subtle: #D8CF001a;
+
+    /* Warm beige — background for the whole window */
+    -color-bg-default: #F3E5CC;
+
+    /* Army — all default body text. Kept dark/neutral since Persimmon and
+       Chartreuse are both too bright to read comfortably as body text. */
+    -color-fg-default: #42421E;
+}
+
+/* ===== Custom styles specific to this app's controls ===== */
+
+/* The star on top of each album cover, before it's favorited */
+.track-star {
+    -fx-text-fill: white;
+    -fx-background-color: rgba(0, 0, 0, 0.45);
+    -fx-background-radius: 50%;
+    -fx-padding: 2 7 2 7;
+    -fx-font-size: 18px;
+}
+
+/* Honey Quartz — the star once favorited (filled ★), its own distinct color */
+.track-star.favorited {
+    -fx-text-fill: #F7B720;
+}
+
+/* Chartreuse at ~25% opacity — background behind every track's title + artist name.
+   This repeats across the whole grid, so it's Chartreuse's biggest role in the app. */
+.track-info {
+    -fx-background-color: #D8CF0040;
+    -fx-background-radius: 8;
+}
+
+/* Khaki — the artist name text */
+.track-artist {
+    -fx-text-fill: #6D7636;
+}
